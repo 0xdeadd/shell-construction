@@ -1,0 +1,96 @@
+{
+  "jobs": [
+    {
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "trackingCode": "SHELL-2025-001",
+      "title": "Kitchen Renovation - Smith Residence",
+      "customer": {
+        "name": "John Smith",
+        "email": "jsmith@email.com",
+        "phone": "(770) 555-0123"
+      },
+      "status": "in-progress",
+      "progress": 65,
+      "startDate": "2025-01-15",
+      "estimatedCompletion": "2025-03-15",
+      "description": "Full kitchen remodel including custom cabinets, granite countertops, tile backsplash, and hardwood flooring. Upgrading all appliances to stainless steel.",
+      "updates": [
+        { "date": "2025-01-15", "note": "Demolition completed. Old cabinets and flooring removed." },
+        { "date": "2025-01-22", "note": "Plumbing and electrical rough-in complete. Passed inspection." },
+        { "date": "2025-02-01", "note": "Custom cabinets installed. Looking great!" },
+        { "date": "2025-02-15", "note": "Granite countertops installed. Waiting on backsplash tile delivery." },
+        { "date": "2025-02-28", "note": "Backsplash complete. Starting hardwood flooring installation." }
+      ],
+      "photos": [],
+      "createdAt": "2025-01-10"
+    },
+    {
+      "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+      "trackingCode": "SHELL-2025-002",
+      "title": "Commercial Office Buildout - Peachtree Plaza",
+      "customer": {
+        "name": "Sarah Johnson",
+        "email": "sjohnson@peachtreeplaza.com",
+        "phone": "(404) 555-0456"
+      },
+      "status": "in-progress",
+      "progress": 30,
+      "startDate": "2025-02-01",
+      "estimatedCompletion": "2025-06-01",
+      "description": "Complete buildout of 3,500 sq ft commercial office space. Includes framing, drywall, flooring, HVAC modifications, and custom reception area.",
+      "updates": [
+        { "date": "2025-02-01", "note": "Project kicked off. Site preparation and layout marking complete." },
+        { "date": "2025-02-10", "note": "Framing for offices and conference room complete." },
+        { "date": "2025-02-20", "note": "HVAC ductwork modifications in progress. Electrical rough-in started." }
+      ],
+      "photos": [],
+      "createdAt": "2025-01-25"
+    },
+    {
+      "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+      "trackingCode": "SHELL-2025-003",
+      "title": "Master Bathroom Remodel - Davis Home",
+      "customer": {
+        "name": "Robert Davis",
+        "email": "rdavis@email.com",
+        "phone": "(678) 555-0789"
+      },
+      "status": "completed",
+      "progress": 100,
+      "startDate": "2024-11-01",
+      "estimatedCompletion": "2025-01-15",
+      "description": "Complete master bathroom renovation with walk-in shower, dual vanity, heated flooring, and custom tile work throughout.",
+      "updates": [
+        { "date": "2024-11-01", "note": "Demo day! Old bathroom gutted and ready for rebuild." },
+        { "date": "2024-11-15", "note": "Plumbing relocated for new shower layout. Subfloor repaired." },
+        { "date": "2024-12-01", "note": "Heated flooring system installed. Tile work started." },
+        { "date": "2024-12-15", "note": "Walk-in shower framed and tiled. Glass door on order." },
+        { "date": "2025-01-05", "note": "Dual vanity and mirrors installed. Final paint touch-ups." },
+        { "date": "2025-01-12", "note": "Final inspection passed. Project complete! Customer thrilled." }
+      ],
+      "photos": [],
+      "createdAt": "2024-10-20"
+    },
+    {
+      "id": "d4e5f6a7-b8c9-0123-defa-234567890123",
+      "trackingCode": "SHELL-2025-004",
+      "title": "Detached Garage Construction - Miller Property",
+      "customer": {
+        "name": "Tom Miller",
+        "email": "tmiller@email.com",
+        "phone": "(770) 555-0321"
+      },
+      "status": "scheduled",
+      "progress": 0,
+      "startDate": "2025-04-01",
+      "estimatedCompletion": "2025-07-01",
+      "description": "New 24x30 detached two-car garage with workshop space. Includes concrete slab foundation, framing, roofing, electrical, and overhead doors.",
+      "updates": [
+        { "date": "2025-03-15", "note": "Permits approved by Coweta County. Materials ordered." },
+        { "date": "2025-03-25", "note": "Site survey completed. Excavation scheduled for April 1st." }
+      ],
+      "photos": [],
+      "createdAt": "2025-03-01"
+    }
+  ]
+}
