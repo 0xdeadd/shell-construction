@@ -25,10 +25,10 @@ export default function Home() {
                 25 Years of Excellence
               </span>
             </div>
-            <h1 className="font-heading text-5xl sm:text-6xl lg:text-7xl font-bold text-cream uppercase leading-tight mb-6">
-              Building
+            <h1 className="font-heading text-6xl sm:text-7xl lg:text-8xl font-bold text-cream uppercase leading-tight mb-6">
+              Shell Built,
               <br />
-              <span className="text-rust">Newnan&apos;s</span> Future
+              <span className="text-safety-yellow">Well Built.</span>
             </h1>
             <p className="text-lg sm:text-xl text-concrete-light mb-8 max-w-xl leading-relaxed">
               From kitchen remodels to commercial buildouts, Shell Construction
